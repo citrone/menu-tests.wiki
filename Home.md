@@ -5,4 +5,5 @@ In this wiki the whole process of creating the application will be described. Th
 Table of contents
 
 [The initial project](https://github.com/citrone/menu-tests/wiki/Create-initial-project)
+
 [Add the menu item](https://github.com/citrone/menu-tests/wiki/Add-the-menu-item)
