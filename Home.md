@@ -1,0 +1,3 @@
+Welcome to the menu-tests wiki!
+
+In this wiki the whole process of creating the application will be described. This should be a base for checking how I did things when in the future I will try to do something similar.
